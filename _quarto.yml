@@ -23,8 +23,6 @@ website:
         href: about/index.qmd
       - text: Research
         href: research/index.qmd
-      - text: Code
-        href: code/index.qmd
       - text: Teaching
         href: teaching/index.qmd
       - icon: github
