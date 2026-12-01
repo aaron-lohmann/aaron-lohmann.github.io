@@ -56,8 +56,8 @@ filters:
 
 # Welcome!
 
-I'm Aaron, an economics PhD candidate at Kiel Institut and Bielefeld University. My research focuses on the intersection of international trade, innovation, and digital technologies.
+I’m Aaron Lohmann, a PhD candidate in economics at the Kiel Institute for the World Economy and Bielefeld University. I study how international trade, innovation, and digital technologies interact.
 
-You can find my CV [here](docs/about/CV.pdf).
+[View my CV](docs/about/CV.pdf).
 
-If you want to get in touch, feel free to email me: [aaron.lohmann\@kielinstitut.de](mailto:aaron.lohmann@kielinstitut.de)
+You can reach me at [aaron.lohmann\@kielinstitut.de](mailto:aaron.lohmann@kielinstitut.de).
