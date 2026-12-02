@@ -1,5 +1,4 @@
 ---
-ca---
 title: "Research"
 listing:
   contents: .
@@ -15,7 +14,7 @@ comments: false
 
 ### Work in progress
 
--   `More peers, more recombination but less exploration: Evidence from software developers` -- Draft coming soon.
+-   `Adopting new technologies: Evidence from software developers` -- [Download PDF](adopting_technologies.pdf){download="adopting_technologies.pdf"}.
 
 -   `When dispersed teams are more successful: Theory and evidence from software` -- with [Gábor Békes](https://sites.google.com/site/bekesg/), [Julian Hinz](https://julianhinz.com), [Miklós Koren](https://koren.mk) -- Draft coming soon.
 
